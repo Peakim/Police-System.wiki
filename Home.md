@@ -1,0 +1,10 @@
+# What is Police System?
+This plugin is a police system plugin that has many features such as a cuff system and a criminal tracking system.
+
+# **ShowCase:**
+
+![cuffshowcase](https://github.com/user-attachments/assets/d59ece81-23ff-4998-89e6-125f30b63e73)
+
+
+
+<img width="1424" height="544" alt="fullycustomize-police-system" src="https://github.com/user-attachments/assets/cbd2b823-ad86-4c46-a3f8-a38e5c31f7f9" />
