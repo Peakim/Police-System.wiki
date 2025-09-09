@@ -1,0 +1,18 @@
+<pre><code>/cuff (player)</code></pre>
+Police-system.cuff.use
+Description: cuff specific player
+<pre><code>/wanted clear (player)</code></pre>
+Police-System.wanted.clear
+Description: clear wanted from player
+<pre><code>/Uncuff (player)</code></pre>
+Police-system.uncuff.use
+Description: Uncuff specific player
+<pre><code>/police-system-reload</code></pre>
+police-system.reload
+Description: for reload config.yml
+<pre><code>/give-pd (Item Type) (player)</code></pre>
+police-system.give-pd
+Description: ItemType Name: Handcuff & Xray
+<pre><code>/judge-convict (player) (time)</code></pre>
+Police-system.Judge
+Description: It is for the judge to imprison criminals.
