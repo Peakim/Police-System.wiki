@@ -4,6 +4,7 @@ This plugin is a police system plugin that has many features such as a cuff syst
 # **ShowCase:**
 
 **# Cuff-System**
+
 ![cuffshowcase](https://github.com/user-attachments/assets/d59ece81-23ff-4998-89e6-125f30b63e73)
 
 
