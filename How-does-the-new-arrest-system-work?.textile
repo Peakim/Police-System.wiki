@@ -1,3 +1,6 @@
+<img width="1920" height="1017" alt="ArrestLocation - showcase PoliceSystem" src="https://github.com/user-attachments/assets/46f72683-b10e-4242-aa2e-2896bed12d51" />
+
+
 The police will take the wanted player to the arrest location.
 (You must create a region called "*arrest*" with the help of Worldguard).
 Then the police will take the player there and enter the command 
