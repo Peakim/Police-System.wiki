@@ -16,3 +16,6 @@ Description: ItemType Name: Handcuff & Xray
 <pre><code>/judge-convict (player) (time)</code></pre>
 Police-system.Judge
 Description: It is for the judge to imprison criminals.
+<pre><code>/wanted set (player) (1/2/3)</code></pre>
+Police-System.wanted.set
+Description: Putting wanted on the player
