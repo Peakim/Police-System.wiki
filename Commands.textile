@@ -19,3 +19,12 @@ Description: It is for the judge to imprison criminals.
 <pre><code>/wanted set (player) (1/2/3)</code></pre>
 Police-System.wanted.set
 Description: Putting wanted on the player
+<pre><code>/jail (player) <seconds> [reason]</code></pre>
+no-permission
+Description: jail player with time
+<pre><code>/jailinfo (player)</code></pre>
+no-permission
+Description: Checking the remaining time of Jill
+<pre><code>/unjail (player)</code></pre>
+no-permission
+Description: unjail palyer
