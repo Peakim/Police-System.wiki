@@ -28,3 +28,6 @@ Description: Checking the remaining time of Jill
 <pre><code>/unjail (player)</code></pre>
 no-permission
 Description: unjail palyer
+<pre><code>/Speedcamera</code></pre>
+police-system.speedcamera
+Description: Place speedcamera
