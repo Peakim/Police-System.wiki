@@ -4,6 +4,12 @@ Description: cuff specific player
 <pre><code>/wanted clear (player)</code></pre>
 Police-System.wanted.clear
 Description: clear wanted from player
+<pre><code>/wantedlist</code></pre>
+Police-system.wantedlist
+Description: see all player have wanteds
+<pre><code>/wanted set (player) (1/2/3)</code></pre>
+Police-System.wanted.set
+Description: Putting wanted on the player
 <pre><code>/Uncuff (player)</code></pre>
 Police-system.uncuff.use
 Description: Uncuff specific player
@@ -16,9 +22,6 @@ Description: ItemType Name: Handcuff & Xray
 <pre><code>/judge-convict (player) (time)</code></pre>
 Police-system.Judge
 Description: It is for the judge to imprison criminals.
-<pre><code>/wanted set (player) (1/2/3)</code></pre>
-Police-System.wanted.set
-Description: Putting wanted on the player
 <pre><code>/jail (player) <seconds> [reason]</code></pre>
 no-permission
 Description: jail player with time
@@ -31,3 +34,6 @@ Description: unjail palyer
 <pre><code>/Speedcamera</code></pre>
 police-system.speedcamera
 Description: Place speedcamera
+<pre><code>/frisk (player)</code></pre>
+police-system.frisk
+Description: search inventory player for sus item
