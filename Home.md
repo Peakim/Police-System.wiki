@@ -2,6 +2,12 @@
 This plugin is a police system plugin that has many features such as a cuff system and a criminal tracking system.
 
 # **ShowCase:**
+![police-system](https://github.com/user-attachments/assets/6d3d84ee-5826-4999-8afe-5762a350c6ae)
+
+![wiki](https://github.com/user-attachments/assets/157b58ca-fcae-4277-bc67-3da07fe8a4b1)
+![discord](https://github.com/user-attachments/assets/1c662372-af16-4edf-ab65-e7dcf6f69e73)
+
+
 
 **# Cuff-System**
 
